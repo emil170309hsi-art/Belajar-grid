@@ -1,0 +1,77 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
+    column-gap: 20px;
+    row-gap: 10px;
+    margin-bottom: 30px;
+    
+}
+.satu-yellow {
+    background-color: yellow;
+
+}
+.dua-red {
+    background-color: red;
+}
+.tiga-blue {
+    background-color: blue;
+}
+.empat-orange {
+    background-color: orange;
+}
+.container-grid {
+    display: grid;
+    grid-template-areas: "heder main"  "heder body"  "heder footer" ;
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-bottom: 30px;
+}
+.heder {
+    grid-area: heder;
+    height: 75px;
+}
+.main {
+    grid-area: main;
+}
+.body {
+    grid-area: body;
+}
+.footer {
+    grid-area: footer;
+}
+.wrap-2{
+    display: grid;
+    grid-template-areas:"satu dua" "tiga dua";
+    row-gap: 5px;
+    column-gap: 5px;
+    padding: 20px 20px;
+    background-color: aqua;
+    border-radius: 5px;
+    
+    
+
+}
+.satu{
+    background-color: rgb(255, 255, 0);
+    border: 1px solid rgb(231, 17, 17);
+    border-radius: 5px;
+    height: 70px;
+    
+    grid-area: satu;
+}
+.dua {
+    background-color: rgb(255, 255, 0);
+    border: 1px solid rgb(224, 12, 12);
+    height: 150px;
+    width: 90px;
+    border-radius: 5px;
+    grid-area: dua;
+}
+.tiga{
+    background-color: rgb(255, 255, 0);
+    border: 1px solid rgb(223, 16, 16);
+    border-radius: 5px;
+    height: 70px;
+    grid-area: tiga;
+}
